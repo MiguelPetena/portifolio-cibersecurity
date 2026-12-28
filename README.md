@@ -94,7 +94,7 @@ Estudante de Tecnologia em Segurança da Informação na FATEC São Caetano do S
 
 | Peça | O que mostra | Habilidades |
 |---|---|---|
-| [Análise de um incidente real: o ataque à C&M Software](01-analise-incidente-cm/) | Análise de incidente, mapeamento no MITRE ATT&CK e recomendações de controles | Tríade CIA, MITRE ATT&CK, NIST CSF 2.0, gestão de riscos |
+| [Análise de um incidente real: o ataque à C&M Software] | Análise de incidente, mapeamento no MITRE ATT&CK e recomendações de controles | Tríade CIA, MITRE ATT&CK, NIST CSF 2.0, gestão de riscos |
 
 ## Como ler este portfólio
 
