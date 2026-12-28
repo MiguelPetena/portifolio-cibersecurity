@@ -1,0 +1,12 @@
+{
+  "name": "Caso C&M Software",
+  "versions": {"layer": "4.5"},
+  "domain": "enterprise-attack",
+  "description": "Estudo do ataque à C&M Software (2025) com base em fontes públicas",
+  "techniques": [
+    {"techniqueID": "T1650", "tactic": "resource-development", "color": "#fdd835", "comment": "Compra do acesso de um insider"},
+    {"techniqueID": "T1078", "tactic": "initial-access", "color": "#fb8c00", "comment": "Uso de credenciais verdadeiras"},
+    {"techniqueID": "T1199", "tactic": "initial-access", "color": "#8e24aa", "comment": "Acesso às instituições por fornecedor confiável"},
+    {"techniqueID": "T1657", "tactic": "impact", "color": "#e53935", "comment": "Desvio de recursos das contas reserva"}
+  ]
+}
